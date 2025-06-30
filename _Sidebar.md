@@ -1,3 +1,3 @@
-- [[Home]]
-- [[Getting Started]]
-- [[API Documentation]]
+- [[主页]]
+- [[快速开始]]
+- [[使用手册]]
